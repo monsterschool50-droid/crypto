@@ -1,0 +1,137 @@
+.site-footer {
+  background-color: #000;
+  color: #FAFAFA;
+  padding: 80px 0 20px 0;
+  font-size: 14px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px; /* Отступ между колонками */
+  flex-wrap: wrap; /* Позволяет колонкам переноситься */
+}
+
+.footer-column {
+  flex: 1; /* Колонки делят пространство */
+  min-width: 200px; /* Минимальная ширина, до переноса */
+}
+
+.footer-column h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.footer-column h4 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.footer-column p {
+  margin-bottom: 16px;
+  color: #FAFAFA;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 12px;
+}
+
+.footer-column a {
+  color: #FAFAFA;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.footer-column a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* --- Форма подписки --- */
+.subscribe-form {
+  position: relative;
+  max-width: 160px; /* Ширина инпута */
+}
+
+.subscribe-form input {
+  width: 100%;
+  background: transparent;
+  border: 1.5px solid #888;
+  border-radius: 4px;
+  padding: 12px 40px 12px 12px; /* Место для иконки */
+  color: #FFF;
+  font-size: 14px;
+}
+
+.subscribe-form .send-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  cursor: pointer;
+  color: #888;
+}
+
+.subscribe-form .send-icon::before {
+  content: '➢'; /* Иконка отправки */
+}
+
+/* --- Скачивание приложения --- */
+.app-promo {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.app-download-links {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.qr-code {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.app-stores {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.app-stores img {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.social-links {
+  display: flex;
+  gap: 24px;
+  margin-top: 24px;
+  font-size: 20px; /* Размер иконок */
+}
+
+/* --- Нижняя полоса --- */
+.footer-bottom {
+  text-align: center;
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid #444; /* Тусклый разделитель */
+  color: #888;
+  font-size: 14px;
+}

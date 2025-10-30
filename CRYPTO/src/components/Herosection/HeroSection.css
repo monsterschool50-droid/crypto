@@ -1,0 +1,84 @@
+.hero-section {
+  padding: 40px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.hero-container {
+  display: flex;
+  gap: 30px;
+}
+
+.hero-sidebar {
+  width: 250px; /* Ширина сайдбара */
+  border-right: 1px solid #e0e0e0;
+  padding-right: 20px;
+}
+
+.hero-sidebar ul li {
+  margin-bottom: 10px;
+}
+
+.hero-sidebar a {
+  font-size: 16px;
+  color: #333;
+}
+
+.hero-sidebar a:hover {
+  color: #DB4444; /* Красный цвет */
+}
+
+.hero-banner {
+  flex-grow: 1; /* Занимает оставшееся пространство */
+  position: relative;
+  background-color: #000; /* Цвет фона баннера */
+  border-radius: 4px;
+  overflow: hidden; /* Обрезаем, если изображение выходит за границы */
+  display: flex; /* Для позиционирования содержимого */
+  align-items: center; /* Центрируем по вертикали */
+  padding: 40px 60px; /* Отступы для контента */
+}
+
+.hero-banner .banner-image {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: 100%; /* Занимает всю высоту */
+  width: auto; /* Автоматическая ширина */
+  object-fit: contain; /* Сохраняем пропорции */
+  opacity: 0.8; /* Немного затемняем */
+}
+
+.hero-banner .banner-content {
+  position: relative; /* Чтобы был поверх изображения */
+  z-index: 1;
+  color: #fff;
+  max-width: 350px; /* Ограничиваем ширину текста */
+}
+
+.hero-banner .brand-logo {
+  margin-bottom: 10px;
+}
+
+.hero-banner .brand-logo img {
+  height: 40px; /* Размер логотипа */
+  filter: invert(1); /* Делаем лого белым */
+}
+
+.hero-banner h2 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 10px 0 20px;
+}
+
+.shop-now-banner-link {
+  color: #fff;
+  text-decoration: underline;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.shop-now-banner-link .arrow-right-icon {
+  font-size: 16px;
+}

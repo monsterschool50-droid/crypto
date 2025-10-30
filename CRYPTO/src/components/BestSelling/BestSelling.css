@@ -1,0 +1,23 @@
+.best-selling-section {
+  padding: 80px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.best-selling-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+/* * В отличие от FlashSales, где была навигация карусели,
+ * здесь просто кнопка "View All".
+ * .header-action - это просто обертка для кнопки.
+ */
+
+.product-grid {
+  display: flex;
+  justify-content: space-between; /* Распределяем карточки по ширине */
+  gap: 30px; /* Отступ между карточками */
+  overflow-x: auto; /* Для мобильных */
+}

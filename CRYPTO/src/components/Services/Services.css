@@ -1,0 +1,61 @@
+.services-section {
+  padding: 100px 0;
+  background-color: #FAFAFA; /* В макете фон светлее, но не белый */
+  /* Можно и без фона, если App.css уже задает фон */
+}
+
+.services-grid {
+  display: flex;
+  justify-content: center; /* Центрируем по горизонтали */
+  align-items: flex-start; /* Выравниваем по верху */
+  gap: 80px; /* Большой отступ между карточками */
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 250px; /* Ограничиваем ширину */
+}
+
+.service-icon-wrapper {
+  /* Внешний круг (серый) */
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #c1c1c1; /* Серый фон для внешнего круга */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.service-icon-bg {
+  /* Внутренний круг (черный) */
+  width: 58px;
+  height: 58px;
+  background-color: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-icon {
+  font-size: 32px;
+  color: #fff; /* В макете иконки белые, но наши emoji цветные */
+  /* Для SVG/Font-Awesome иконок здесь бы подошел 'filter: invert(1)' */
+}
+
+.service-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.service-description {
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.5;
+}

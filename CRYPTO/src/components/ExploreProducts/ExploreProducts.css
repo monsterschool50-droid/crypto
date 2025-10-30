@@ -1,0 +1,28 @@
+.explore-products-section {
+  padding: 80px 0;
+  /* Нет разделителя внизу, так как следующая секция (New Arrival) идет сразу */
+}
+
+.explore-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.product-grid-explore {
+  display: grid;
+  /* 4 колонки равной ширины */
+  grid-template-columns: repeat(4, 1fr);
+  /* Отступы между рядами и колонками */
+  gap: 30px;
+}
+
+/* * В .section-footer нет нужды, если мы перенесли его стили в App.css.
+ * Если ты этого не сделал, добавь в App.css:
+ *
+ * .section-footer {
+ * text-align: center;
+ * margin-top: 60px;
+ * }
+ */
